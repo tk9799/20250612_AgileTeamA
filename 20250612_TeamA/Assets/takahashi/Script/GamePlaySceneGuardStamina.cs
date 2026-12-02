@@ -37,7 +37,7 @@ public class GamePlaySceneGuardStamina : MonoBehaviour
                 currentStamina = 0;
             }
             staminagage.fillAmount = currentStamina / maxStaminaGauge;
-            Debug.Log(currentStamina);
+            //Debug.Log(currentStamina);
         }
         else if (currentStamina == 0)
         {
@@ -46,7 +46,7 @@ public class GamePlaySceneGuardStamina : MonoBehaviour
         }
 
         chargeTime += Time.deltaTime;
-        Debug.Log(canStamina);
+        //Debug.Log(canStamina);
 
         if (chargeTime >= 3.0f)
         {
@@ -63,18 +63,12 @@ public class GamePlaySceneGuardStamina : MonoBehaviour
 
 
                 staminagage.fillAmount = currentStamina / maxStaminaGauge;
-                Debug.Log(currentStamina);
+                //Debug.Log(currentStamina);
 
                 recoveryStamina = false;
             }
             chargeTime = 0f;
         }
 
-        if (currentStamina < maxStaminaGauge)
-        {
-            //StartCoroutine(ChargeStamina());
-
-
-        }
     }
 }
